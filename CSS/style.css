@@ -1,0 +1,59 @@
+/* Reset */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Generics */
+
+body {
+    background-color: #fff387;
+    font-family: Helvetica, sans-serif;
+}
+
+header {
+    margin-bottom: 4rem;
+}
+
+/* Utils */
+
+.mrgn-btm {
+    margin-bottom: 3rem;
+}
+
+.main-container {
+    max-width: 80%;
+    margin: 0 auto;
+}
+
+.flex-container1 {
+    display: flex;
+    flex-flow: row wrap;
+    background-color: #7301dd;
+    justify-content: flex-end;
+    align-items: flex-end;
+}
+
+.flex-container1 button {
+    background-color: #7301dd;
+    color: #ffd700;
+    padding: 10px;  
+    font-size: 1.5rem;
+    font-weight: bold;
+    border: 3px solid #ffd700;
+    border-radius: 3%;
+    cursor: pointer;
+}
+
+.flex-container2 {
+    display: flex;
+    flex-flow: column wrap;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+h1 {
+    align-self: center;
+}
