@@ -17,9 +17,13 @@ header {
     margin-bottom: 4rem;
 }
 
+footer {
+
+}
+
 /* Utils */
 
-.mrgn-btm {
+section.flex-container2 * {
     margin-bottom: 3rem;
 }
 
@@ -43,7 +47,6 @@ header {
     font-size: 1.5rem;
     font-weight: bold;
     border: 3px solid #ffd700;
-    border-radius: 3%;
     cursor: pointer;
 }
 
@@ -56,4 +59,12 @@ header {
 
 h1 {
     align-self: center;
+}
+
+.flex-container3 {
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
 }
