@@ -17,9 +17,6 @@ header {
     margin-bottom: 4rem;
 }
 
-footer {
-
-}
 
 /* Utils */
 
@@ -28,17 +25,22 @@ section.flex-container2 * {
 }
 
 .main-container {
-    max-width: 80%;
+    max-width: 80vw;
     margin: 0 auto;
 }
 
 .flex-container1 {
     display: flex;
+    width: 100vw;
     flex-flow: row wrap;
     background-color: #7301dd;
     justify-content: flex-end;
     align-items: flex-end;
+    align-content: center;
+    position: fixed;
+    top: 0;
 }
+
 
 .flex-container1 button {
     background-color: #7301dd;
@@ -58,13 +60,23 @@ section.flex-container2 * {
 }
 
 h1 {
+    font-size: 3rem;
     align-self: center;
+}
+
+h2 {
+    font-size: 1.5rem;
 }
 
 .flex-container3 {
     display: flex;
-    flex-flow: row nowrap;
-    justify-content: center;
+    flex-flow: column wrap;
+    justify-content: flex-end;
     align-items: center;
     align-content: center;
+    background-color: #ffd700;
+    padding: 2rem;
+    position: sticky;
+    bottom: 0;
+    border-top: #7301dd 4px solid;
 }
